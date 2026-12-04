@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Abdullah Mustafa — Software Engineer. C# and .NET, web applications, APIs, and applied AI." />
+  <img src="./assets/profile-header-v3.svg" width="100%" alt="Abdullah Mustafa — Software Engineer. C# and .NET, web applications, APIs, and applied AI." />
 </p>
 
 <p align="center">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter" title="Approximate badge requests, not unique visitors"><img src="https://komarev.com/ghpvc/?username=AbdullahSoudi&amp;label=Profile%20views&amp;color=1976a3&amp;style=flat-square" alt="Profile views (approximate)" /></a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/soudi26/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp;
   <a href="#engineering-toolkit"><strong>Tech stack</strong></a> &nbsp;·&nbsp;
@@ -15,7 +17,7 @@ I build web applications, APIs, research tools, and automation. My foundation is
 
 ### 01 — ITeacher | Full-stack learning management
 
-<a href="https://iteacher-demo-demo.up.railway.app/"><img src="./assets/iteacher-preview.jpg" width="720" alt="Actual ITeacher live demo welcome page with teacher and student role selection" /></a>
+<a href="https://iteacher-demo-demo.up.railway.app/"><img src="./assets/iteacher-preview.jpg" width="100%" alt="Actual ITeacher live demo welcome page with teacher and student role selection" /></a>
 
 An Arabic RTL learning platform with teacher and student workflows, course enrollment, video lessons, and learning progress.
 
@@ -31,23 +33,25 @@ An Arabic RTL learning platform with teacher and student workflows, course enrol
 
 ---
 
-### 02 — E-Learning Platform | Collaborative .NET development
+### 02 — SWE Jobs | Automation & reliable delivery
+
+<a href="https://t.me/TechJobs0"><img src="./assets/swe-jobs-flow.svg" width="100%" alt="SWE Jobs pipeline: discovery, freshness and role classification, SQLite outbox, Telegram topics. Click to join TechJobs0." /></a>
+
+A software-job discovery and Telegram notification system focused on fresh listings, duplicate prevention, role classification, persistent delivery state, retries, and scheduled execution.
+
+`Python` `SQLite` `Telegram API` `GitHub Actions`
+
+[**Join Telegram community ↗**](https://t.me/TechJobs0) &nbsp;·&nbsp; [Source & design](https://github.com/AbdullahSoudi/SWE-Jobs)
+
+---
+
+### 03 — E-Learning Platform | Collaborative .NET development
 
 Contributed the student scheduling API to a team-built learning platform: calendars, upcoming events, deadlines, and event details. Implemented the schedule service, API controller, and response DTOs.
 
 `C#` `ASP.NET Core` `SQL Server`
 
 [Repository ↗](https://github.com/Nourhanshaban78/ElearningWebApplication) &nbsp;·&nbsp; [**My merged contribution — PR #51**](https://github.com/Nourhanshaban78/ElearningWebApplication/pull/51)
-
----
-
-### 03 — SWE Jobs | Automation & reliable delivery
-
-A software-job discovery and Telegram notification system focused on fresh listings, duplicate prevention, role classification, persistent delivery state, retries, and scheduled execution.
-
-`Python` `SQLite` `Telegram API` `GitHub Actions`
-
-[Source & design ↗](https://github.com/AbdullahSoudi/SWE-Jobs)
 
 ---
 
