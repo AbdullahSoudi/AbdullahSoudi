@@ -1,105 +1,84 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Abdullah Mustafa — Software Engineer. Problem solving, software development, and applied AI." />
+  <img src="./assets/profile-header.svg" width="100%" alt="Abdullah Mustafa — Software Engineer. C# and .NET, web applications, APIs, and applied AI." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/soudi26/"><strong>LinkedIn</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#engineering-foundations"><strong>Foundations</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#selected-work"><strong>Projects</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#ai-in-my-workflow"><strong>AI workflow</strong></a>
+  <a href="https://www.linkedin.com/in/soudi26/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp;
+  <a href="#engineering-toolkit"><strong>Tech stack</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/AbdullahSoudi?tab=repositories"><strong>All repositories</strong></a>
 </p>
 
-I build web applications, APIs, research tools, and automation. My work brings together **software engineering fundamentals**, **practical product development**, and **AI-assisted workflows**.
-
-## Engineering foundations
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>01 / Problem solving &amp; DSA</h3>
-<p>Breaking problems into clear steps, choosing suitable data structures and algorithms, and reasoning about correctness, time complexity, and memory usage.</p>
-</td>
-<td width="50%" valign="top">
-<h3>02 / Databases</h3>
-<p>Relational data modeling, SQL, and persistent application state. Hands-on project experience with <strong>SQL Server, PostgreSQL, and SQLite</strong>.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>03 / Competitive programming</h3>
-<p><strong>ECPC participant — 2022 &amp; 2023</strong><br/>
-<strong>IEEEXtreme participant</strong></p>
-<p>Applying algorithmic thinking to contest problems under time and memory constraints.</p>
-</td>
-<td width="50%" valign="top">
-<h3>04 / Teaching &amp; communication</h3>
-<p><strong>Instructor at ICPC Minia — 2023</strong></p>
-<p>Making complex ideas easier to understand through clear explanations, step-by-step reasoning, and practical examples.</p>
-</td>
-</tr>
-</table>
+I build web applications, APIs, research tools, and automation. My foundation is **C# and .NET, problem solving, and relational databases**. I enjoy turning requirements into practical software, choosing appropriate architecture, and verifying behavior with tests.
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Nourhanshaban78/ElearningWebApplication">E-Learning Platform ↗</a></h3>
-<p><strong>Collaborative .NET development</strong></p>
-<p>A team-built learning platform. I contributed student scheduling APIs for calendars, upcoming events, deadlines, and event details, merged in <a href="https://github.com/Nourhanshaban78/ElearningWebApplication/pull/51">PR #51</a>.</p>
-<p><code>C#</code> <code>ASP.NET Core</code> <code>SQL Server</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AbdullahSoudi/smart-agent-experiment">Smart Agent Experiment ↗</a></h3>
-<p><strong>AI in a research setting</strong></p>
-<p>Built for a postgraduate researcher conducting an experiment with university students. Combines adaptive Arabic AI feedback with code-controlled scenarios, interaction logs, and authenticated researcher reports with CSV exports.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>Groq</code> <code>PostgreSQL</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AbdullahSoudi/ITeacher">ITeacher ↗</a></h3>
-<p><strong>Learning management</strong></p>
-<p>A teacher-focused learning application with student accounts, course enrollment, video lessons, and progress tracking. Includes teacher/student access roles and token-authenticated APIs.</p>
-<p><code>Laravel</code> <code>React</code> <code>SQLite</code> <code>Tailwind CSS</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AbdullahSoudi/SWE-Jobs">SWE Jobs ↗</a></h3>
-<p><strong>Automation &amp; integrations</strong></p>
-<p>Discovers fresh software jobs and routes Telegram alerts by role. Handles duplicate detection, freshness checks, persistent delivery state, retries, and scheduled execution.</p>
-<p><code>Python</code> <code>SQLite</code> <code>Telegram API</code> <code>GitHub Actions</code></p>
-</td>
-</tr>
-</table>
+### 01 — ITeacher | Full-stack learning management
 
-## AI in my workflow
+<a href="https://iteacher-demo-demo.up.railway.app/"><img src="./assets/iteacher-preview.jpg" width="720" alt="Actual ITeacher live demo welcome page with teacher and student role selection" /></a>
 
-**Claude Code · Codex · Cursor**
+An Arabic RTL learning platform with teacher and student workflows, course enrollment, video lessons, and learning progress.
 
-I use AI coding tools throughout development: exploring codebases, planning changes, implementing features, debugging, refactoring, and writing documentation.
+**Engineering highlights:** session authentication and CSRF, resource-level authorization, transactional data integrity, efficient queries, and containerized delivery.
 
-- **Give useful context:** define the problem, constraints, and expected behavior.
-- **Review the work:** examine generated code, architectural choices, and edge cases.
-- **Verify the result:** use relevant tests and debugging checks before shipping.
+**59 backend tests · 35 frontend tests · 56 concurrent HTTP requests** — verified in CI, plus real-browser checks against the deployed demo.
 
-My work also includes **building AI into applications**. In Smart Agent Experiment, the model evaluates responses while application code controls scenario branching, with validation and experiment version tracking.
+`Laravel` `PHP` `React` `SQLite` `Docker` `GitHub Actions`
 
-## Technical toolkit
+[**Live demo ↗**](https://iteacher-demo-demo.up.railway.app/) &nbsp;·&nbsp; [Source & architecture](https://github.com/AbdullahSoudi/ITeacher/tree/release/portfolio-v1) &nbsp;·&nbsp; [Test evidence](https://github.com/AbdullahSoudi/ITeacher/actions/runs/47420891696)
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | C# · TypeScript · JavaScript · Python · PHP · SQL |
-| Web & APIs | ASP.NET Core · Laravel · Next.js · React |
-| Databases | SQL Server · PostgreSQL / Neon · SQLite |
-| Development tools | Git · GitHub Actions · Claude Code · Codex · Cursor |
-| Integrations | LLM APIs · Telegram API |
+<sub>The public demo uses synthetic, read-only data and may sleep between visits. The release branch contains the verified portfolio implementation.</sub>
+
+---
+
+### 02 — E-Learning Platform | Collaborative .NET development
+
+Contributed the student scheduling API to a team-built learning platform: calendars, upcoming events, deadlines, and event details. Implemented the schedule service, API controller, and response DTOs.
+
+`C#` `ASP.NET Core` `SQL Server`
+
+[Repository ↗](https://github.com/Nourhanshaban78/ElearningWebApplication) &nbsp;·&nbsp; [**My merged contribution — PR #51**](https://github.com/Nourhanshaban78/ElearningWebApplication/pull/51)
+
+---
+
+### 03 — SWE Jobs | Automation & reliable delivery
+
+A software-job discovery and Telegram notification system focused on fresh listings, duplicate prevention, role classification, persistent delivery state, retries, and scheduled execution.
+
+`Python` `SQLite` `Telegram API` `GitHub Actions`
+
+[Source & design ↗](https://github.com/AbdullahSoudi/SWE-Jobs)
+
+---
+
+### 04 — Smart Agent Experiment | Applied AI
+
+A research application for adaptive Arabic AI feedback with code-controlled scenario branching. It validates model output, records experiment interactions, and provides authenticated reports and CSV exports.
+
+`Next.js` `TypeScript` `Groq` `PostgreSQL`
+
+[Source & research design ↗](https://github.com/AbdullahSoudi/smart-agent-experiment)
+
+## Engineering toolkit
+
+**Languages** — C# · TypeScript · JavaScript · Python · PHP · SQL
+
+**Web & APIs** — ASP.NET Core · Laravel · Next.js · React
+
+**Data** — SQL Server · PostgreSQL · SQLite
+
+**Delivery & tools** — Git · Docker · GitHub Actions · Claude Code · Codex · Cursor
+
+## Foundations & experience
+
+- **Problem solving:** data structures, algorithms, complexity analysis, and debugging.
+- **Competitive programming:** ECPC participant (2022 & 2023) and IEEEXtreme participant.
+- **Teaching:** ICPC Minia instructor (2023) — explaining technical concepts and mentoring learners.
+- **AI-assisted engineering:** I use coding agents for exploration, planning, implementation, and review, while keeping requirements, architectural decisions, and verification explicit.
 
 ---
 
 <p align="center">
-  <strong>Let's build something useful.</strong><br/>
-  <a href="https://www.linkedin.com/in/soudi26/">Connect on LinkedIn</a> · <a href="https://github.com/AbdullahSoudi?tab=repositories">Explore my repositories</a>
+  <strong>Interested in building useful software and solving real problems.</strong><br />
+  <a href="https://www.linkedin.com/in/soudi26/">Connect on LinkedIn ↗</a>
 </p>
