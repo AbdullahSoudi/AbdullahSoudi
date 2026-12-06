@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/antonkomarev/github-profile-views-counter" title="Approximate badge requests, not unique visitors"><img src="https://komarev.com/ghpvc/?username=AbdullahSoudi&amp;label=Profile%20views&amp;color=1976a3&amp;style=flat-square" alt="Profile views (approximate)" /></a>
   &nbsp;·&nbsp;
+  <a href="https://abdullahsoudi.github.io/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/soudi26/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp;
   <a href="#engineering-toolkit"><strong>Tech stack</strong></a> &nbsp;·&nbsp;
