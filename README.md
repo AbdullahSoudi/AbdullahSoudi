@@ -1,64 +1,101 @@
 <p align="center">
-  <img src="./assets/profile-header-v3.svg" width="100%" alt="Abdullah Mustafa — Software Engineer. C# and .NET, web applications, APIs, and applied AI." />
+  <img src="./assets/profile-header-v4.svg" width="100%" alt="Abdullah Mustafa — Software Engineer based in Riyadh, Saudi Arabia. Backend systems, web applications, automation and applied AI." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/antonkomarev/github-profile-views-counter" title="Approximate badge requests, not unique visitors"><img src="https://komarev.com/ghpvc/?username=AbdullahSoudi&amp;label=Profile%20views&amp;color=1976a3&amp;style=flat-square" alt="Profile views (approximate)" /></a>
-  &nbsp;·&nbsp;
   <a href="https://abdullahsoudi.github.io/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/soudi26/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp;
-  <a href="#engineering-toolkit"><strong>Tech stack</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/AbdullahSoudi?tab=repositories"><strong>All repositories</strong></a>
+  <a href="https://www.linkedin.com/in/soudi26/"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp;
+  <a href="#selected-work"><strong>Projects</strong></a> &nbsp;·&nbsp;
+  <a href="#engineering-toolkit"><strong>Tech stack</strong></a>
 </p>
 
-I build web applications, APIs, research tools, and automation. My foundation is **C# and .NET, problem solving, and relational databases**. I enjoy turning requirements into practical software, choosing appropriate architecture, and verifying behavior with tests.
+I'm a **Software Engineer based in Riyadh, Saudi Arabia**, open to software engineering opportunities. I build business applications, backend services and intelligent automation with a focus on practical architecture, data integrity and reliable delivery.
+
+My core stack is C#, ASP.NET Core and relational databases. I also work with Python, JavaScript and AI-assisted engineering. I use coding agents to accelerate implementation and review while keeping requirements, technical decisions and verification explicit.
 
 ## Selected work
 
-### 01 — ITeacher | Full-stack learning management
+### 01 — Loulouat El Nile | Booking & scheduling system
 
-<a href="https://iteacher-demo-demo.up.railway.app/"><img src="./assets/iteacher-preview.jpg" width="100%" alt="Actual ITeacher live demo welcome page with teacher and student role selection" /></a>
+`Private client project` · `Arabic RTL` · `Demo / verification`
 
-An Arabic RTL learning platform with teacher and student workflows, course enrollment, video lessons, and learning progress.
+<p align="center">
+  <img src="./assets/loulouat-rooms-calendar.png" width="100%" alt="Actual room reservation calendar from the Loulouat El Nile test application, with a synthetic booking and real-time connection status" />
+</p>
 
-**Engineering highlights:** session authentication and CSRF, resource-level authorization, transactional data integrity, efficient queries, and containerized delivery.
+A business application for a photography venue, bringing room reservations, photography sessions, payments and availability into one staff workspace.
 
-**59 backend tests · 35 frontend tests · 56 concurrent HTTP requests** — verified in CI, plus real-browser checks against the deployed demo.
+**Engineering:** database-enforced room availability, transactional booking and payment changes, concurrency safeguards, role-based access, audit history and SignalR updates.
 
-`Laravel` `PHP` `React` `SQLite` `Docker` `GitHub Actions`
+`C#` `ASP.NET Core MVC` `EF Core` `SQL Server` `SignalR`
 
-[**Live demo ↗**](https://iteacher-demo-demo.up.railway.app/) &nbsp;·&nbsp; [Source & architecture](https://github.com/AbdullahSoudi/ITeacher/tree/release/portfolio-v1) &nbsp;·&nbsp; [Test evidence](https://github.com/AbdullahSoudi/ITeacher/actions/runs/47420891696)
+<details>
+<summary>View photography capacity administration</summary>
+<p align="center">
+  <img src="./assets/loulouat-photography-capacity.png" width="100%" alt="Actual photography capacity policy administration interface from the isolated verification application" />
+</p>
+</details>
 
-<sub>The public demo uses synthetic, read-only data and may sleep between visits. The release branch contains the verified portfolio implementation.</sub>
+<sub>Actual application screenshots from browser verification using test data. Private source code and customer records are not published. Final production acceptance is separate from this showcase.</sub>
+
+[Project overview ↗](https://abdullahsoudi.github.io/)
 
 ---
 
-### 02 — SWE Jobs | Automation & reliable delivery
+### 02 — SWE Jobs | Automated job discovery
 
-<a href="https://t.me/TechJobs0"><img src="./assets/swe-jobs-flow.svg" width="100%" alt="SWE Jobs pipeline: discovery, freshness and role classification, SQLite outbox, Telegram topics. Click to join TechJobs0." /></a>
+<a href="https://t.me/TechJobs0"><img src="./assets/swe-jobs-flow.svg" width="100%" alt="SWE Jobs pipeline: discovery, freshness and role classification, SQLite outbox and Telegram delivery. Click to open the Telegram community." /></a>
 
-A software-job discovery and Telegram notification system focused on fresh listings, duplicate prevention, role classification, persistent delivery state, retries, and scheduled execution.
+An operational Python workflow that discovers fresh software jobs and delivers them to organized Telegram topics.
+
+**Engineering:** bilingual role classification, freshness gates, duplicate prevention, persistent delivery state, bounded retries and scheduled execution.
 
 `Python` `SQLite` `Telegram API` `GitHub Actions`
 
-[**Join Telegram community ↗**](https://t.me/TechJobs0) &nbsp;·&nbsp; [Source & design](https://github.com/AbdullahSoudi/SWE-Jobs)
+[**Telegram community ↗**](https://t.me/TechJobs0) · [Source & design ↗](https://github.com/AbdullahSoudi/SWE-Jobs)
 
 ---
 
-### 03 — E-Learning Platform | Collaborative .NET development
+### 03 — iTeacher | Full-stack learning management
 
-Contributed the student scheduling API to a team-built learning platform: calendars, upcoming events, deadlines, and event details. Implemented the schedule service, API controller, and response DTOs.
+<a href="https://iteacher-demo-demo.up.railway.app/"><img src="./assets/iteacher-preview.jpg" width="100%" alt="Actual iTeacher demo welcome page with teacher and student role selection" /></a>
 
-`C#` `ASP.NET Core` `SQL Server`
+An Arabic learning platform for managing courses, enrollments, video lessons and student progress.
 
-[Repository ↗](https://github.com/Nourhanshaban78/ElearningWebApplication) &nbsp;·&nbsp; [**My merged contribution — PR #51**](https://github.com/Nourhanshaban78/ElearningWebApplication/pull/51)
+**Engineering:** session authentication, resource-level authorization, transactional data integrity and containerized deployment.
+
+**Verified release:** 59 backend tests · 35 frontend tests · 56 concurrent HTTP requests.
+
+`Laravel` `PHP` `React` `SQLite` `Docker` `GitHub Actions`
+
+[**Live demo ↗**](https://iteacher-demo-demo.up.railway.app/) · [Verified source & architecture ↗](https://github.com/AbdullahSoudi/ITeacher/tree/release/portfolio-v1) · [Test evidence ↗](https://github.com/AbdullahSoudi/ITeacher/actions/runs/47420891696)
+
+<sub>Read-only public demo with synthetic data; hosting may sleep between visits.</sub>
 
 ---
 
-### 04 — Smart Agent Experiment | Applied AI
+### 04 — MaktabPro | Electronic services office management
 
-A research application for adaptive Arabic AI feedback with code-controlled scenario branching. It validates model output, records experiment interactions, and provides authenticated reports and CSV exports.
+`Private client project` · `In development`
+
+A Saudi office management system designed around employee service orders, cashier collections and management reporting.
+
+**Engineering:** role-separated workflows, service catalog, transactional order processing, idempotent submissions and row-version concurrency. Financial settlement rules and final delivery are not presented as complete.
+
+`C#` `ASP.NET Core MVC` `EF Core` `SQL Server`
+
+[Project overview ↗](https://abdullahsoudi.github.io/)
+
+## Open source & collaboration
+
+| Contribution | Evidence |
+| --- | --- |
+| **Consolonia** — C# / XAML gallery cleanup, removal of obsolete image-loading logic | [Merged PR #732 ↗](https://github.com/Consolonia/Consolonia/pull/732) |
+| **E-Learning Platform** — student scheduling API, calendar, upcoming events and deadlines | [Merged PR #51 ↗](https://github.com/Nourhanshaban78/ElearningWebApplication/pull/51) |
+
+## Applied AI
+
+**Smart Agent Experiment** — an applied research application for Arabic AI feedback, code-controlled scenario transitions and experiment reporting. The application validates model output and keeps scenario decisions in code.
 
 `Next.js` `TypeScript` `Groq` `PostgreSQL`
 
@@ -66,24 +103,22 @@ A research application for adaptive Arabic AI feedback with code-controlled scen
 
 ## Engineering toolkit
 
-**Languages** — C# · TypeScript · JavaScript · Python · PHP · SQL
+| Area | Tools & practices |
+| --- | --- |
+| **Backend & APIs** | C#, ASP.NET Core, EF Core, REST, Python, Laravel |
+| **Web** | JavaScript, TypeScript, React, Next.js, HTML/CSS |
+| **Data** | SQL Server, PostgreSQL, SQLite |
+| **Quality & delivery** | SOLID, testing, Git, Docker, CI/CD |
+| **AI-assisted engineering** | Claude Code, Codex, Cursor, structured agent workflows and code review |
 
-**Web & APIs** — ASP.NET Core · Laravel · Next.js · React
-
-**Data** — SQL Server · PostgreSQL · SQLite
-
-**Delivery & tools** — Git · Docker · GitHub Actions · Claude Code · Codex · Cursor
-
-## Foundations & experience
-
-- **Problem solving:** data structures, algorithms, complexity analysis, and debugging.
-- **Competitive programming:** ECPC participant (2022 & 2023) and IEEEXtreme participant.
-- **Teaching:** ICPC Minia instructor (2023) — explaining technical concepts and mentoring learners.
-- **AI-assisted engineering:** I use coding agents for exploration, planning, implementation, and review, while keeping requirements, architectural decisions, and verification explicit.
+B.Sc. Computer Science (2024) · ICPC Minia instructor and mentor · ECPC and IEEEXtreme participant.
 
 ---
 
 <p align="center">
-  <strong>Interested in building useful software and solving real problems.</strong><br />
-  <a href="https://www.linkedin.com/in/soudi26/">Connect on LinkedIn ↗</a>
+  <strong>Open to software engineering opportunities in Riyadh, Saudi Arabia.</strong><br />
+  <a href="https://abdullahsoudi.github.io/">Explore my portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/soudi26/">Connect on LinkedIn ↗</a>
+</p>
+<p align="center">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter" title="Approximate badge requests, not unique visitors"><img src="https://komarev.com/ghpvc/?username=AbdullahSoudi&amp;label=Profile%20views&amp;color=1976a3&amp;style=flat-square" alt="Approximate profile views" /></a>
 </p>
