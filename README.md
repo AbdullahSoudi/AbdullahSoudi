@@ -86,6 +86,10 @@ A Saudi office management system designed around employee service orders, cashie
 
 [Project overview ↗](https://abdullahsoudi.github.io/)
 
+<img src="./assets/maktabpro-employee-orders.png" width="100%" alt="MaktabPro employee order list showing paid, pending and cancelled test orders" />
+
+<sub>Employee order list from browser QA, with synthetic data.</sub>
+
 ## Open source & collaboration
 
 | Contribution | Evidence |
